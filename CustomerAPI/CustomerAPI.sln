@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomerAPI", "CustomerAPI\CustomerAPI.csproj", "{DC5482C6-11AB-438D-A7E8-5C8B7BEFB5F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomerAPI.Specifications", "CustomerAPI.Specifications\CustomerAPI.Specifications.csproj", "{5A313F10-3331-45A6-AF2B-315FF8F9741C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC5482C6-11AB-438D-A7E8-5C8B7BEFB5F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC5482C6-11AB-438D-A7E8-5C8B7BEFB5F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC5482C6-11AB-438D-A7E8-5C8B7BEFB5F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC5482C6-11AB-438D-A7E8-5C8B7BEFB5F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A313F10-3331-45A6-AF2B-315FF8F9741C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A313F10-3331-45A6-AF2B-315FF8F9741C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A313F10-3331-45A6-AF2B-315FF8F9741C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A313F10-3331-45A6-AF2B-315FF8F9741C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
