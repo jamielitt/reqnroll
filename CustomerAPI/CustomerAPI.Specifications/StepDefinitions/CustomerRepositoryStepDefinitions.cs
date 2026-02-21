@@ -4,12 +4,11 @@ using Reqnroll;
 namespace CustomerAPI.Specifications.StepDefinitions;
 
 [Binding]
-public class CustomerRepositoryStepDefinitions
+public class CustomerRepositoryStepDefinitions(ScenarioContext scenarioContext)
 {
     [Given("the test runs")]
     public void GivenTheTestRuns()
     {
-        //ScenarioContext.StepIsPending();
     }
 
     [When("HelloWorld is called")]
@@ -17,13 +16,13 @@ public class CustomerRepositoryStepDefinitions
     {
         CustomerRepository repository = new CustomerRepository();
         var result = repository.HelloWorld();
-        ScenarioContext.Current["HelloWorld"] = result;
+        scenarioContext["HelloWorld"] = result;
     }
 
     [Then("ensure that the text says {string}")]
     public void ThenEnsureThatTheTextSays(string p0)
     {
-        var result = ScenarioContext.Current["HelloWorld"];
+        var result = scenarioContext["HelloWorld"];
         Assert.That(result, Is.EqualTo(p0));
     }
 }
